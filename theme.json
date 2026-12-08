@@ -2,7 +2,7 @@
   "theme_api": 1,
   "id": "io.github.vibhu.not-another-anime",
   "name": "Not Another Anime",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "A dual dark/light Yapfast adaptation of NotAnotherAnimeTheme, with the original charcoal and selective emerald dark look, a soft sakura light look, anime wallpaper, and native frosted-glass panes.",
   "authors": [
     "puckzxz (original theme)",
@@ -563,7 +563,7 @@
       "meta": {
         "colour": "#AEB0B8",
         "size": 12,
-        "max_width": 148
+        "max_width": 140
       }
     },
     "bubbles": {
