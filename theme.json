@@ -2,8 +2,8 @@
   "theme_api": 1,
   "id": "io.github.vibhu.not-another-anime",
   "name": "Not Another Anime",
-  "version": "3.0.4",
-  "description": "A dual-mode, reference-faithful NotAnotherAnimeTheme adaptation for Yapfast: charcoal and selective emerald in dark mode, sakura-lavender in light mode, with native adjustable frosted-glass panes and an accessibility-audited palette.",
+  "version": "3.0.5",
+  "description": "A dual dark/light Yapfast adaptation of NotAnotherAnimeTheme, with a reference-faithful charcoal palette, selective emerald accents, anime wallpaper and frosted-glass panes.",
   "authors": [
     "puckzxz (original theme)",
     "OpenAI (Yapfast adaptation)"
@@ -390,7 +390,7 @@
         "toast"
       ],
       "blur": 24,
-      "opacity": 0.58,
+      "opacity": 0.34,
       "highlight": "#FFFFFF66",
       "inset": {
         "blur": 3,
@@ -581,7 +581,7 @@
   },
   "icons": {
     "logo": {
-      "file": "icons/sakura.svg",
+      "file": "sakura.svg",
       "colour": "keep"
     }
   },
@@ -613,11 +613,11 @@
     {
       "id": "glass-tint",
       "label": "Glass tint",
-      "description": "How much of each pane is its own surface rather than the blurred wallpaper. The range keeps both theme modes readable at every setting.",
+      "description": "Lower values reveal more blurred wallpaper; higher values make the panes darker.",
       "kind": "slider",
-      "default": 0.58,
-      "min": 0.52,
-      "max": 0.82,
+      "default": 0.34,
+      "min": 0.14,
+      "max": 0.64,
       "step": 0.02,
       "paths": [
         "art.glass.opacity"
@@ -785,7 +785,7 @@
         "outline-field": "#2420332A",
         "text": "#25232D",
         "secondary": "#514E5B",
-        "muted": "#554D5E",
+        "muted": "#625B6A",
         "faint": "#918C9B",
         "accent": "#3558C9",
         "accent-hover": "#2A48AD",
@@ -811,7 +811,7 @@
         "menu": "#F8F6FBF0",
         "menu-line": "#24203320",
         "composer": "#FFFFFFCC",
-        "placeholder": "#554D5E",
+        "placeholder": "#625B6A",
         "mentioned": "#E7A33A26",
         "mentioned-hover": "#E7A33A3D",
         "composer-focus": "#3558C9",
@@ -879,7 +879,7 @@
             "toast"
           ],
           "blur": 24,
-          "opacity": 0.58,
+          "opacity": 0.66,
           "highlight": "#FFFFFFB3",
           "inset": {
             "blur": 3,
@@ -917,12 +917,12 @@
             "ink": "#FFFFFF"
           },
           "folder": {
-            "colour": "#554D5E"
+            "colour": "#625B6A"
           }
         },
         "channel_rows": {
           "icon": {
-            "colour": "#554D5E",
+            "colour": "#625B6A",
             "selected": "#FFFFFF"
           },
           "selected": {
@@ -933,10 +933,10 @@
             }
           },
           "ink": {
-            "read": "#554D5E",
+            "read": "#625B6A",
             "unread": "#25232D",
             "selected": "#FFFFFF",
-            "muted": "#554D5E"
+            "muted": "#77717F"
           },
           "meta": {
             "badge": {
@@ -947,7 +947,7 @@
         },
         "member_rows": {
           "meta": {
-            "colour": "#554D5E",
+            "colour": "#625B6A",
             "max_width": 140
           }
         }
