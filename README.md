@@ -60,3 +60,8 @@ This package includes both Yapfast theme variants:
 - **Light:** a soft sakura-tinted light palette with dark readable text and lighter frosted panes.
 
 Yapfast's Auto mode can select between the dark and light variants based on the system appearance where supported.
+
+
+### Selected-row contrast (v3.0.2)
+
+Selected rows now use explicit foreground/background pairs: dark `#FFFFFF` on muted forest `#315445`, and light `#FFFFFF` on muted indigo `#495F98`. Both exceed the WCAG 4.5:1 body-text contrast threshold.

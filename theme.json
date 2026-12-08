@@ -2,7 +2,7 @@
   "theme_api": 1,
   "id": "io.github.vibhu.not-another-anime",
   "name": "Not Another Anime",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "A dual dark/light Yapfast adaptation of NotAnotherAnimeTheme, with the original charcoal and selective emerald dark look, a soft sakura light look, anime wallpaper, and native frosted-glass panes.",
   "authors": [
     "puckzxz (original theme)",
@@ -63,7 +63,7 @@
     "mentioned": "#FAA61A12",
     "mentioned-hover": "#FAA61A20",
     "composer-focus": "#43B581",
-    "row-selected": "#43B58129",
+    "row-selected": "#315445",
     "pill": "#43B581",
     "toggle-off": "#4A4D55",
     "knob-off": "#D6D7DC",
@@ -72,7 +72,8 @@
     "members": "#07080AB8",
     "account": "#07080ACC",
     "actions": "#FFFFFF14",
-    "actions-hover": "#FFFFFF26"
+    "actions-hover": "#FFFFFF26",
+    "row-selected-text": "#FFFFFF"
   },
   "shape": {
     "button": {
@@ -752,12 +753,13 @@
         "mentioned": "#FAA61A12",
         "mentioned-hover": "#FAA61A20",
         "composer-focus": "#43B581",
-        "row-selected": "#43B58129",
+        "row-selected": "#315445",
         "pill": "#43B581",
         "code": "#00000099",
         "embed": "#00000099",
         "members": "#07080AB8",
-        "account": "#07080ACC"
+        "account": "#07080ACC",
+        "row-selected-text": "#FFFFFF"
       }
     },
     "light": {
@@ -811,7 +813,7 @@
         "mentioned": "#E7A33A26",
         "mentioned-hover": "#E7A33A3D",
         "composer-focus": "#3558C9",
-        "row-selected": "#3558C91C",
+        "row-selected": "#495F98",
         "pill": "#43A77A",
         "toggle-off": "#B6B2BF",
         "knob-off": "#FFFFFF",
@@ -820,7 +822,8 @@
         "members": "#EDECF1E8",
         "account": "#EDECF1F0",
         "actions": "#24203312",
-        "actions-hover": "#24203324"
+        "actions-hover": "#24203324",
+        "row-selected-text": "#FFFFFF"
       },
       "art": {
         "surfaces": {
