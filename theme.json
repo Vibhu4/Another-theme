@@ -2,8 +2,8 @@
   "theme_api": 1,
   "id": "io.github.vibhu.not-another-anime",
   "name": "Not Another Anime",
-  "version": "2.0.0",
-  "description": "A Yapfast adaptation of puckzxz’s NotAnotherAnimeTheme: charcoal transparency, anime wallpaper, selective emerald accents, orange mentions, and native frosted-glass panes with adjustable blur.",
+  "version": "3.0.0",
+  "description": "A dual dark/light Yapfast adaptation of NotAnotherAnimeTheme, with the original charcoal and selective emerald dark look, a soft sakura light look, anime wallpaper, and native frosted-glass panes.",
   "authors": [
     "puckzxz (original theme)",
     "OpenAI (Yapfast adaptation)"
@@ -721,5 +721,182 @@
         "art.particles": null
       }
     }
-  ]
+  ],
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "rail": "#050507B8",
+        "sidebar": "#07080AB8",
+        "panel": "#090A0DB8",
+        "chat": "#000000B8",
+        "stage": "#08090CB8",
+        "raised": "#101115D9",
+        "field": "#111216C9",
+        "sunken": "#050506D9",
+        "text": "#F2F3F5",
+        "secondary": "#C9CBD1",
+        "muted": "#9A9DA6",
+        "faint": "#747883",
+        "accent": "#43B581",
+        "accent-hover": "#3CCA8A",
+        "on-accent": "#07170F",
+        "accent-soft": "#43B58129",
+        "link": "#00AFF4",
+        "tooltip": "#101115E8",
+        "on-tooltip": "#F2F3F5",
+        "selection": "#43B58145",
+        "focus-ring": "#43B581",
+        "menu": "#0F1014CC",
+        "composer": "#00000099",
+        "mentioned": "#FAA61A12",
+        "mentioned-hover": "#FAA61A20",
+        "composer-focus": "#43B581",
+        "row-selected": "#43B58129",
+        "pill": "#43B581",
+        "code": "#00000099",
+        "embed": "#00000099",
+        "members": "#07080AB8",
+        "account": "#07080ACC"
+      }
+    },
+    "light": {
+      "base": "sakura",
+      "colours": {
+        "rail": "#E8E7ECF0",
+        "sidebar": "#EDECF1E8",
+        "panel": "#F4F2F7E8",
+        "chat": "#F5F3F8E6",
+        "stage": "#ECEAF1E8",
+        "raised": "#FFFFFFF2",
+        "field": "#FFFFFFE8",
+        "sunken": "#E6E3EBE8",
+        "hover": "#2420330D",
+        "active": "#43B58120",
+        "row-hover": "#2420330A",
+        "line": "#24203320",
+        "edge": "#FFFFFFF2",
+        "outline": "#24203324",
+        "outline-chat": "#2420331C",
+        "outline-field": "#2420332A",
+        "text": "#25232D",
+        "secondary": "#514E5B",
+        "muted": "#716D7B",
+        "faint": "#918C9B",
+        "accent": "#3558C9",
+        "accent-hover": "#2A48AD",
+        "on-accent": "#FFFFFF",
+        "accent-soft": "#3558C922",
+        "live": "#27864B",
+        "loud": "#B66A12",
+        "link": "#245FC7",
+        "button-default": "#24203312",
+        "button-default-hover": "#24203320",
+        "overlay": "#171522",
+        "shimmer": "#FFFFFF80",
+        "reply-spine": "#43A77A",
+        "tooltip": "#FFFFFFF2",
+        "avatar": "#D8D4E0",
+        "accent-text": "#2A48AD",
+        "on-tooltip": "#25232D",
+        "selection": "#3558C933",
+        "focus-ring": "#3558C9",
+        "scrollbar": "#514E5B66",
+        "scrollbar-track": "#24203312",
+        "scrim": "#17152280",
+        "menu": "#F8F6FBF0",
+        "menu-line": "#24203320",
+        "composer": "#FFFFFFCC",
+        "placeholder": "#716D7B",
+        "mentioned": "#E7A33A26",
+        "mentioned-hover": "#E7A33A3D",
+        "composer-focus": "#3558C9",
+        "row-selected": "#3558C91C",
+        "pill": "#43A77A",
+        "toggle-off": "#B6B2BF",
+        "knob-off": "#FFFFFF",
+        "code": "#E9E6EFED",
+        "embed": "#ECE9F2E8",
+        "members": "#EDECF1E8",
+        "account": "#EDECF1F0",
+        "actions": "#24203312",
+        "actions-hover": "#24203324"
+      },
+      "art": {
+        "surfaces": {
+          "window": [
+            {
+              "image": "wallpaper.webp",
+              "fit": "cover",
+              "opacity": 0.48,
+              "dim": 0.6
+            }
+          ],
+          "popout": [
+            {
+              "image": "wallpaper.webp",
+              "fit": "cover",
+              "opacity": 0.16,
+              "dim": 0.68
+            }
+          ],
+          "profile-pane": [
+            {
+              "image": "wallpaper.webp",
+              "fit": "cover",
+              "opacity": 0.12,
+              "dim": 0.72
+            }
+          ]
+        },
+        "glass": {
+          "surfaces": [
+            "rail",
+            "sidebar",
+            "chat",
+            "members",
+            "account",
+            "composer",
+            "menu",
+            "dialog",
+            "card",
+            "picker",
+            "popout",
+            "profile-pane",
+            "settings",
+            "aside",
+            "actions",
+            "tooltip",
+            "embed",
+            "code",
+            "header",
+            "footer",
+            "toast"
+          ],
+          "blur": 24,
+          "opacity": 0.66,
+          "highlight": "#FFFFFFB3",
+          "inset": {
+            "blur": 3,
+            "x": 0,
+            "y": 2,
+            "colour": "#FFFFFF80"
+          },
+          "gap": 14,
+          "radius": 16,
+          "rim": {
+            "colour": "#FFFFFFA6",
+            "width": 1
+          }
+        },
+        "overlays": [
+          {
+            "kind": "vignette",
+            "colour": "#FFFFFF",
+            "opacity": 0.12
+          }
+        ]
+      }
+    }
+  }
 }

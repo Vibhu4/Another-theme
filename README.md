@@ -50,3 +50,13 @@ yapfast --theme-dev .\not-another-anime-yapfast-v2
 ```
 
 The manifest is valid JSON and all referenced images exist. Run `yapfast theme check` on the installed Windows build before sharing or publishing; this package has not been executed inside Yapfast here.
+
+
+## Theme modes
+
+This package includes both Yapfast theme variants:
+
+- **Dark:** the reference-inspired charcoal/black look with selective emerald accents and amber mention highlights.
+- **Light:** a soft sakura-tinted light palette with dark readable text and lighter frosted panes.
+
+Yapfast's Auto mode can select between the dark and light variants based on the system appearance where supported.
