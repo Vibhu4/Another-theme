@@ -2,8 +2,8 @@
   "theme_api": 1,
   "id": "io.github.vibhu.not-another-anime",
   "name": "Not Another Anime",
-  "version": "3.0.3",
-  "description": "A dual dark/light Yapfast adaptation of NotAnotherAnimeTheme, with the original charcoal and selective emerald dark look, a soft sakura light look, anime wallpaper, and native frosted-glass panes.",
+  "version": "3.0.4",
+  "description": "A dual-mode, reference-faithful NotAnotherAnimeTheme adaptation for Yapfast: charcoal and selective emerald in dark mode, sakura-lavender in light mode, with native adjustable frosted-glass panes and an accessibility-audited palette.",
   "authors": [
     "puckzxz (original theme)",
     "OpenAI (Yapfast adaptation)"
@@ -390,7 +390,7 @@
         "toast"
       ],
       "blur": 24,
-      "opacity": 0.34,
+      "opacity": 0.58,
       "highlight": "#FFFFFF66",
       "inset": {
         "blur": 3,
@@ -509,7 +509,7 @@
         "colour": "#FFFFFF66"
       },
       "badge": {
-        "ground": "#F04747",
+        "ground": "#B82F45",
         "ink": "#FFFFFF"
       },
       "folder": {
@@ -543,7 +543,7 @@
       "meta": {
         "inset": 8,
         "badge": {
-          "ground": "#F04747",
+          "ground": "#B82F45",
           "ink": "#FFFFFF"
         }
       }
@@ -613,11 +613,11 @@
     {
       "id": "glass-tint",
       "label": "Glass tint",
-      "description": "Lower values reveal more blurred wallpaper; higher values make the panes darker.",
+      "description": "How much of each pane is its own surface rather than the blurred wallpaper. The range keeps both theme modes readable at every setting.",
       "kind": "slider",
-      "default": 0.34,
-      "min": 0.14,
-      "max": 0.64,
+      "default": 0.58,
+      "min": 0.52,
+      "max": 0.82,
       "step": 0.02,
       "paths": [
         "art.glass.opacity"
@@ -785,7 +785,7 @@
         "outline-field": "#2420332A",
         "text": "#25232D",
         "secondary": "#514E5B",
-        "muted": "#716D7B",
+        "muted": "#554D5E",
         "faint": "#918C9B",
         "accent": "#3558C9",
         "accent-hover": "#2A48AD",
@@ -811,7 +811,7 @@
         "menu": "#F8F6FBF0",
         "menu-line": "#24203320",
         "composer": "#FFFFFFCC",
-        "placeholder": "#716D7B",
+        "placeholder": "#554D5E",
         "mentioned": "#E7A33A26",
         "mentioned-hover": "#E7A33A3D",
         "composer-focus": "#3558C9",
@@ -879,7 +879,7 @@
             "toast"
           ],
           "blur": 24,
-          "opacity": 0.66,
+          "opacity": 0.58,
           "highlight": "#FFFFFFB3",
           "inset": {
             "blur": 3,
@@ -901,6 +901,56 @@
             "opacity": 0.12
           }
         ]
+      },
+      "layout": {
+        "bubbles": {
+          "own": "#F0DCE6",
+          "other": "#F8F5F9",
+          "own_text": "#352A35"
+        },
+        "rail_tiles": {
+          "divider": {
+            "colour": "#9F8193"
+          },
+          "badge": {
+            "ground": "#B82F45",
+            "ink": "#FFFFFF"
+          },
+          "folder": {
+            "colour": "#554D5E"
+          }
+        },
+        "channel_rows": {
+          "icon": {
+            "colour": "#554D5E",
+            "selected": "#FFFFFF"
+          },
+          "selected": {
+            "underline": {
+              "colour": "#3558C9",
+              "width": 2,
+              "offset": 0
+            }
+          },
+          "ink": {
+            "read": "#554D5E",
+            "unread": "#25232D",
+            "selected": "#FFFFFF",
+            "muted": "#554D5E"
+          },
+          "meta": {
+            "badge": {
+              "ground": "#B82F45",
+              "ink": "#FFFFFF"
+            }
+          }
+        },
+        "member_rows": {
+          "meta": {
+            "colour": "#554D5E",
+            "max_width": 140
+          }
+        }
       }
     }
   }
