@@ -54,6 +54,8 @@ The manifest is valid JSON and all referenced images exist. Run `yapfast theme c
 
 ## Theme modes
 
+Version 3.0.3 improves action-button surface contrast in both variants.
+
 This package includes both Yapfast theme variants:
 
 - **Dark:** the reference-inspired charcoal/black look with selective emerald accents and amber mention highlights.
@@ -62,6 +64,6 @@ This package includes both Yapfast theme variants:
 Yapfast's Auto mode can select between the dark and light variants based on the system appearance where supported.
 
 
-### Selected-row contrast (v3.0.2)
+### Selected-row contrast (3.0.3)
 
 Selected rows now use explicit foreground/background pairs: dark `#FFFFFF` on muted forest `#315445`, and light `#FFFFFF` on muted indigo `#495F98`. Both exceed the WCAG 4.5:1 body-text contrast threshold.
